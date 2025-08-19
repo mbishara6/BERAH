@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:one_factor/screens/registrationComplete.dart';
 
 class Verification extends StatelessWidget {
   const Verification({super.key});
@@ -184,7 +185,11 @@ class OtpForm extends StatelessWidget {
         ),
         const SizedBox(height:30,),
         ElevatedButton(
-            onPressed:(){},
+            onPressed:(){
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (context)=>RegistrationComplete()),
+              );
+            },
             style: ElevatedButton.styleFrom(
               elevation: 0,
               backgroundColor: Colors.black,
